@@ -29,7 +29,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/daily/index.html</loc>
+    <loc>https://ceobe33.github.io/project/gallery/index.html</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -38,7 +38,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/gallery/index.html</loc>
+    <loc>https://ceobe33.github.io/project/daily/index.html</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -66,24 +66,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/Main/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/b1083a7ebb7f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/52f6774660bf/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -182,6 +164,24 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/b1083a7ebb7f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/52f6774660bf/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/7b2931dbc70d/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -218,34 +218,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/73a5ba33bd64/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/48d02d6d4575/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/548c802279c8/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/2dc2c8d9974d/</loc>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/a5aaf6c08a4d/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -263,34 +236,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/a5aaf6c08a4d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/6debc8b5e789/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/22a587f2d36d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/159eccabcaad/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -362,7 +308,196 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/73a5ba33bd64/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/48d02d6d4575/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/548c802279c8/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/2dc2c8d9974d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/a004360a3a49/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/159eccabcaad/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/2bcaeb79c343/22a587f2d36d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/5d952c60ec8e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/0e27d57cff51/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/1f389178587a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/fd84bf4d7ad3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/8d4465068e85/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/bf50c64c64d4/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/179263ab3450/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/ddd50be64c9b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/84e00a5da6d7/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/a9cdb20e655c/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/0f1f1d6959ee/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/7f01035ff1be/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/371d8de75af3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/a494157e584f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/69fb13cbdad5/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -461,141 +596,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/bf50c64c64d4/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/179263ab3450/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/ddd50be64c9b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/84e00a5da6d7/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/a9cdb20e655c/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/0f1f1d6959ee/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/7f01035ff1be/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/a494157e584f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/371d8de75af3/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/69fb13cbdad5/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/5d952c60ec8e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/0e27d57cff51/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/1f389178587a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/fd84bf4d7ad3/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/8d4465068e85/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/0eff27b18e54/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -659,6 +659,51 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/26529c3f941d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/5f877fa9f1c7/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/2f1106ad6d33/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/56b6f1664093/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/5bcb027847ce/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/9f1e2ad547cd/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -714,105 +759,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/55e606d1688e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/26529c3f941d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/5f877fa9f1c7/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/2f1106ad6d33/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/344be5bee6a5/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/25ff9dd6f959/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/bdb8775d0d61/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/3b489ee75e9e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/31130c074a8d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/61d3a975df11/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/812d2af32669/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/fa79526f1345/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -893,25 +839,97 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/56b6f1664093/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/5bcb027847ce/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/0a8d6e7d41f1/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/344be5bee6a5/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/25ff9dd6f959/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/bdb8775d0d61/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/3b489ee75e9e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/31130c074a8d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/61d3a975df11/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/812d2af32669/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/fa79526f1345/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/58b306fa6f4c/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/75a56cc6ee8e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -939,24 +957,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/abe8041da6c6/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/58b306fa6f4c/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/75a56cc6ee8e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1073,6 +1073,24 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/ae1e06efe7b1/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/f6831dffb25f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/ea00577684f4/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1127,69 +1145,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/ae1e06efe7b1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/e90067bc07e2/f6831dffb25f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/d6a2b8d343d9/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/b634a87abd51/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/4ede476aea75/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/757da58b9fae/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/06cf941fea41/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/fb2170259182/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1208,7 +1163,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/7b2618f23d59/</loc>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/767dc0120ea0/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1217,7 +1172,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/767dc0120ea0/</loc>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/7b2618f23d59/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1289,6 +1244,15 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/b634a87abd51/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/c3e7d7de0675/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1299,6 +1263,51 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/1ad7efd192e2/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/d6a2b8d343d9/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/4ede476aea75/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/757da58b9fae/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/cc7dc787965f/06cf941fea41/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/1e85556f1338/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1380,15 +1389,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/ba91d07fe45f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/1e85556f1338/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1514,33 +1514,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/b14a72a96910/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/913e07c406fb/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/afc7f371eed2/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/3696c8c81790/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1622,6 +1595,33 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/b14a72a96910/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/913e07c406fb/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/afc7f371eed2/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/9d538a5f9d57/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -1641,6 +1641,24 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/bba3358f1fa7/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/5cbf3501887f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/c3cfe28122ee/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1677,6 +1695,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/4e7ceab3ee06/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/455eaf095afb/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1757,16 +1784,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/5cbf3501887f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/c3cfe28122ee/</loc>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/727607531266/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1776,15 +1794,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/f5503b1fcbfd/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/727607531266/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1874,7 +1883,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/455eaf095afb/</loc>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/5d2ca574085e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1884,15 +1893,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/43de68061d69/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/5d2ca574085e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -1929,6 +1929,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/7f491fc45ca7/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/ce5288691a8f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2045,42 +2054,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/ce5288691a8f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/20a509e0ef14/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/eb99dbf3190b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/83343c32ff45/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/e6fc42e3d801/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -2135,7 +2108,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/c234db9678d0/</loc>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/d8401556d4a0/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2144,7 +2117,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/d8401556d4a0/</loc>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/c234db9678d0/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2217,6 +2190,33 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/82971e1ce665/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/20a509e0ef14/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/eb99dbf3190b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/f37f2c0c1152/83343c32ff45/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2378,7 +2378,16 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/fe2e95298a30/</loc>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/e9c52a8556e4/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/4871840ee31f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2388,6 +2397,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/1b3ce227f6e2/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/fe2e95298a30/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2504,24 +2522,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/e9c52a8556e4/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/4871840ee31f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/fd51ff26b55d/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -2558,61 +2558,16 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/507e827bbf9f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/c1c40c62b4d9/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/d62c5cfd598f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/b7f1335a0766/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/e660ec6aae53/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/753fe3af6da2/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/4a901a8ae601/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/ad19c26f5388/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2631,15 +2586,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/3716ed79b6a9/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/ad19c26f5388/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2693,7 +2639,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/8012b49669c7/</loc>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/507e827bbf9f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2702,7 +2648,97 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/842e42e90e60/</loc>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/c1c40c62b4d9/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/d62c5cfd598f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/884a577d6f3e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/116fde70cf92/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/f598eb3aedea/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/f4baba8c217b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/8ea82b553a37/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/c09985924835/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/b7f1335a0766/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/e660ec6aae53/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/753fe3af6da2/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2738,7 +2774,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/63bee6bba847/</loc>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/ca92cb54c960/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2747,7 +2783,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/ca92cb54c960/</loc>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/63bee6bba847/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2837,7 +2873,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/884a577d6f3e/</loc>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/8012b49669c7/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2846,43 +2882,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/116fde70cf92/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/f598eb3aedea/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/f4baba8c217b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/8ea82b553a37/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/c09985924835/</loc>
+    <loc>https://ceobe33.github.io/project/posts/dd28dcf6d8b9/842e42e90e60/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -2990,24 +2990,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/a7b5cb943a5f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/379725ef9d50/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/ce2f861406be/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -3026,7 +3008,16 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/f109b1f9ce7f/</loc>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/a7b5cb943a5f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/379725ef9d50/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3044,7 +3035,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/47de2efe1dfa/</loc>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/f109b1f9ce7f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3080,7 +3071,25 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/47de2efe1dfa/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/d3f11c9f8643/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/079ba5a6eb4e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3126,15 +3135,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/603f4d86f85f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/079ba5a6eb4e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3215,15 +3215,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/1ca2bd8e517f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/88142b39a79c/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -3233,16 +3224,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/5cfd5a22436d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/e2190bf23604/</loc>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/1ca2bd8e517f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3287,6 +3269,42 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/5cfd5a22436d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/e2190bf23604/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/da63ff0315f5/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/161548aa8afc/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/living20200315/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -3323,24 +3341,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/da63ff0315f5/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/161548aa8afc/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/0ffffc7849d4/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -3369,6 +3369,96 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/85e8ffe630e2/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/3031b50dee8e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/db997b1fbd8a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/d6c72d77c684/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/7196a206557b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/a8d752ef71c5/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/50ac61e58ac0/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/88ab2791f9e8/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/d66c07dc5f07/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/8f6b70765b14/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/aeac60c0ac5e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3521,96 +3611,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/3031b50dee8e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/db997b1fbd8a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/d6c72d77c684/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/7196a206557b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/a8d752ef71c5/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/50ac61e58ac0/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/88ab2791f9e8/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/d66c07dc5f07/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/8f6b70765b14/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/ebb2ddc72903/aeac60c0ac5e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/b20f818a966b/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -3648,69 +3648,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/fa9b6d59fe76/a37b6e2ea398/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/d90e42b05caa/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/f870a957413c/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/a9eb07e46718/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/917c8c8fef9b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/b4f67d52bff9/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/a3121c620b3c/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/a1239a3d00f8/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3773,7 +3710,115 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/f870a957413c/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/d90e42b05caa/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/a9eb07e46718/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/917c8c8fef9b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/b4f67d52bff9/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/a3121c620b3c/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/b22ef15acea7/a1239a3d00f8/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/323ecbd34694/eed82fdfe64a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/ecd74010e550/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/912a5dfe4c7f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/e02be906d080/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/d6639dce775d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/f574f51081d5/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -3845,24 +3890,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/912a5dfe4c7f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/ecd74010e550/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/d59e86dec191/99f9e2ed0ee8/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -3926,51 +3953,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/e02be906d080/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/d6639dce775d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/f574f51081d5/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/4ad70e2248ae/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/21d722f4bd71/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/d59e86dec191/8a5d4ad6d556/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -4017,60 +3999,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/d59e86dec191/b885e7551768/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/433a45fd2e65/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/481a678d5a62/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/ffea41494075/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/f843a485d986/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/2874813dc0fc/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/cdf586286f9e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4133,6 +4061,78 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/4ad70e2248ae/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/21d722f4bd71/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/481a678d5a62/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/433a45fd2e65/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/ffea41494075/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/f843a485d986/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/2874813dc0fc/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/cdf586286f9e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/d59e86dec191/b5dd4c0fd75d/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -4151,7 +4151,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/0cb7144d32c9/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/761ce5542fb9/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4160,7 +4160,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/761ce5542fb9/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d59e86dec191/0cb7144d32c9/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4215,15 +4215,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/d59e86dec191/49c72efde85f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/d49f9e17a155/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4385,79 +4376,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/7051fc2ab118/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/344ed0260206/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/6cb188382d27/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/f52d9338ea70/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/cc2d2941ae32/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/2dbfc97255c6/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/b5c78748f149/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/9c5acc3c901d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/d7349e800374/</loc>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/d49f9e17a155/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4547,6 +4466,114 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/7051fc2ab118/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/344ed0260206/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/6cb188382d27/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/f52d9338ea70/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/cc2d2941ae32/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/2dbfc97255c6/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/b5c78748f149/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/9c5acc3c901d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/10832b93bde0/d7349e800374/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/22498fa27f81/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/ae44e9d4285a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/e2447e3ba800/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/d4a564764146/402c561070c7/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -4593,87 +4620,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/d4a564764146/463ccfee92f5/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/6838d89aaab1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/950b59c2c1ea/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/d51e9b07e793/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/838ace5d052d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/6a57d6161bfa/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/e68e2118e2f1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/3ef12cbfd474/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/d3cedc2d890b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/8ee889e1e628/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4781,7 +4727,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/22498fa27f81/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/6838d89aaab1/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4790,7 +4736,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/ae44e9d4285a/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/950b59c2c1ea/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4799,7 +4745,115 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/e2447e3ba800/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/d51e9b07e793/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/838ace5d052d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/e68e2118e2f1/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/6a57d6161bfa/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/3ef12cbfd474/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/d3cedc2d890b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/8ee889e1e628/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/249757e075b0/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/2941edd2f699/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/cf7752f118ee/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/a27a540348e2/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/cb1e97a7baca/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/e33c0de0f418/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4880,7 +4934,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/619b6a30a03c/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/a29c71dc70f9/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4889,7 +4943,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/a29c71dc70f9/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/619b6a30a03c/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4916,60 +4970,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/2941edd2f699/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/cf7752f118ee/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/249757e075b0/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/a27a540348e2/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/cb1e97a7baca/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/e33c0de0f418/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/d4a564764146/032d94913bc5/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -4988,7 +4988,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/72664d2a04ce/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/09467b16f0d6/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -4997,7 +4997,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d4a564764146/09467b16f0d6/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d4a564764146/72664d2a04ce/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5079,6 +5079,78 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/799b332dca32/3c515cfd9468/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/799b332dca32/9547ef842774/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/3bbcd35439c7/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/dc7d8d7d3c42/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/d45af21f1bd4/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/44dfd86c97cb/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/c12eea9cc5fd/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/5608adae6e3d/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/27125e8dc497/7694c09aa719/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5186,7 +5258,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/27125e8dc497/71a642535931/</loc>
+    <loc>https://ceobe33.github.io/project/posts/27125e8dc497/d5b2557e3eb3/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5195,7 +5267,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/27125e8dc497/d5b2557e3eb3/</loc>
+    <loc>https://ceobe33.github.io/project/posts/27125e8dc497/71a642535931/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5222,70 +5294,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/799b332dca32/9547ef842774/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/e273c6ceb732/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/dc7d8d7d3c42/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/3bbcd35439c7/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/d45af21f1bd4/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/44dfd86c97cb/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/c12eea9cc5fd/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d599fe7993f0/5608adae6e3d/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5321,7 +5330,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/27125e8dc497/7694c09aa719/</loc>
+    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/48d77f790abb/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5429,7 +5438,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/48d77f790abb/</loc>
+    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/bba46d845f38/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5492,7 +5501,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/93197c932fc7/</loc>
+    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/84dd4ae7dc85/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5501,7 +5510,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/84dd4ae7dc85/</loc>
+    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/93197c932fc7/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5672,42 +5681,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/487b061c9adc/bba46d845f38/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/5c8b986162d0/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/c434d894ad3e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/77b093ee612e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/34fac604aa36/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -5717,7 +5690,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/4e7179e5fa08/</loc>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/8c8a3ff9d3c6/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5726,7 +5699,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/8c8a3ff9d3c6/</loc>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/4e7179e5fa08/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5816,6 +5789,51 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/5c8b986162d0/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/c434d894ad3e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/77b093ee612e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/02ffeedf6bfb/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/43306ba4eb4b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/c48d403ecabc/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -5870,15 +5888,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/cc09b859ba61/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/c52e626b1614/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -5897,16 +5906,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/02ffeedf6bfb/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/43306ba4eb4b/</loc>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/cc09b859ba61/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5924,7 +5924,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/6a49015e2b11/</loc>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/f6b6f75ebb9b/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -5933,7 +5933,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/f6b6f75ebb9b/</loc>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/6a49015e2b11/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6032,7 +6032,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/4ccc94589436/</loc>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/ff3ebe135b00/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6041,7 +6041,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/ff3ebe135b00/</loc>
+    <loc>https://ceobe33.github.io/project/posts/49f2e57bf32d/4ccc94589436/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6527,6 +6527,60 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/eb26b7f18985/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/e0a0b6c82b52/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/3baa98a54a30/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/c7f7df487f5a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/7666ddb27ab3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/dd0ffc5a9f27/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/5173d31099dd/fa0dc38f46e4/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -6599,52 +6653,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/eb26b7f18985/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/e0a0b6c82b52/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/3baa98a54a30/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/c7f7df487f5a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/7666ddb27ab3/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/dd0ffc5a9f27/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/c81f8c842537/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6662,7 +6671,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/c81f8c842537/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/9c7edc5ad459/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6671,7 +6680,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/9c7edc5ad459/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/8e55af71c8e7/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6689,7 +6698,43 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/8e55af71c8e7/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/d7725105fac1/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/e7dff28c79af/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/5be272207e28/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/861eddeba4ee/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/4eb32ad5955a/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6761,16 +6806,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/d7725105fac1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/e7dff28c79af/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/9155e16e2556/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6806,43 +6842,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/5be272207e28/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/861eddeba4ee/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/4eb32ad5955a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/5173d31099dd/b3b7b437ac10/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/9155e16e2556/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6896,7 +6896,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/bfb4fdf1c415/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/e5737e9280fd/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6905,7 +6905,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/e5737e9280fd/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/bfb4fdf1c415/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -6923,6 +6923,15 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/736c3bfa82df/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/5173d31099dd/16235024ec04/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -6932,7 +6941,43 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/736c3bfa82df/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/da7beafaf3df/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/4e3185edc44a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/32bd10c1eb4a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/0d7e71f76fa4/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/3801f35ab8a3/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7085,7 +7130,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/da7beafaf3df/</loc>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/505f16afbdcb/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7094,34 +7139,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/4e3185edc44a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/32bd10c1eb4a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/0d7e71f76fa4/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/3801f35ab8a3/</loc>
+    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/01107160691d/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7229,16 +7247,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/505f16afbdcb/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/5173d31099dd/01107160691d/</loc>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/8409d5458652/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7248,15 +7257,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/7081e7886a65/a6ffcdca19ce/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/8409d5458652/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7346,7 +7346,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/22161162a864/</loc>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/f030b88be320/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7355,7 +7355,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/f030b88be320/</loc>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/22161162a864/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7418,7 +7418,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/48d5414d4df3/</loc>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/c203b63846f6/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7428,15 +7428,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/7081e7886a65/57a79199857e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/c203b63846f6/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7472,15 +7463,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/552251f135de/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/7081e7886a65/bbd667cfb97b/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -7490,7 +7472,25 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/552251f135de/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/7081e7886a65/328958240c06/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/48d5414d4df3/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7536,6 +7536,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/7081e7886a65/7887e95e2966/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/76767d3fbf72/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7661,7 +7670,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/b0f252bb632e/</loc>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/4ea3e65d776d/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7670,7 +7679,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/4ea3e65d776d/</loc>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/b0f252bb632e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7706,7 +7715,16 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/76767d3fbf72/</loc>
+    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/a39180dbbf08/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/bca89a5f975f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7778,24 +7796,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/a39180dbbf08/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/7081e7886a65/bca89a5f975f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/904f13c9b5aa/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -7850,7 +7850,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/08409655ffee/</loc>
+    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/0e9cb03e3b2e/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7859,7 +7859,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/0e9cb03e3b2e/</loc>
+    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/08409655ffee/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -7940,15 +7940,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/b466e66de536/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/a13599b6f05e/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -7994,6 +7985,15 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/b466e66de536/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/03941556593f/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -8021,7 +8021,25 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/0ebaf952c389/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/a4014bfb5cf6/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/4c7795412af6/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8048,25 +8066,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/4c7795412af6/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/c1072e974bd2/83928b89436f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/0ebaf952c389/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8111,15 +8111,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/7032755500aa/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/6ef94b41ee31/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -8129,7 +8120,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/8172268a06d0/</loc>
+    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/7032755500aa/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8139,6 +8130,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/5258b2ba8b2b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/8172268a06d0/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8192,7 +8192,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/ab2ec22e5e4a/</loc>
+    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/ba7514e58933/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8201,7 +8201,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/ba7514e58933/</loc>
+    <loc>https://ceobe33.github.io/project/posts/ea5f43d675d9/ab2ec22e5e4a/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8219,7 +8219,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/f60e6b59a742/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/839ea1eb7e4b/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8237,16 +8237,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/839ea1eb7e4b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/dee840b23ad8/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/f60e6b59a742/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8256,6 +8247,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/1f82dc5b51d6/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/dee840b23ad8/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8282,15 +8282,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/83d323ff1fea/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/a34270d9cdea/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -8301,6 +8292,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/ff9c8636f9d4/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/83d323ff1fea/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8372,7 +8372,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/e724b87c826c/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/297e8294aa11/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8381,7 +8381,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/297e8294aa11/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/e724b87c826c/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8426,7 +8426,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/ce0b8f09ee5f/</loc>
+    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/284a84871301/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8435,7 +8435,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/d3798dcbae5a/284a84871301/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/ce0b8f09ee5f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8480,7 +8480,43 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/e11a5c003796/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/915c03340e15/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/624944df0388/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/70d85140a428/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/94466c03a27f/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/b9984e226e02/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8490,6 +8526,33 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/6e984b9b5f4c/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/e11a5c003796/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/3c5ebf578555/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/91af639725bc/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8543,70 +8606,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/624944df0388/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/915c03340e15/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/70d85140a428/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/94466c03a27f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/b9984e226e02/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/6b1a4baa7663/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/3c5ebf578555/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/91af639725bc/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8633,7 +8633,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/749ac4cfddeb/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/b45fe1c717dc/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8642,7 +8642,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/b45fe1c717dc/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/749ac4cfddeb/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8670,60 +8670,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/bcbd1aae7f48/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/GPTManagementDo/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/300230214a6f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/GPTManagementImprove/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/c3f56dd66eeb/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/4f0b4f4eb501/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/english-corrections/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8831,7 +8777,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/db0cc40d4a69/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/GPTManagementDo/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8840,7 +8786,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/247701e5dc61/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/300230214a6f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8849,7 +8795,34 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/76d50b846062/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/GPTManagementImprove/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/c3f56dd66eeb/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/4f0b4f4eb501/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/english-corrections/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -8894,15 +8867,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/196078332fff/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/aab6801d306a/c97c726e0d19/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -8912,7 +8876,70 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/196078332fff/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/aab6801d306a/f694f718a31e/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a14fa3bfe626/db0cc40d4a69/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/247701e5dc61/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/76d50b846062/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/336d9d7c5f57/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/f41b068fd879/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/ab2572c0a242/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9002,33 +9029,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/f41b068fd879/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/336d9d7c5f57/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/ab2572c0a242/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/aab6801d306a/49991dca5a2f/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -9066,6 +9066,78 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/aab6801d306a/5f1b093f7b34/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/d72dfa1e4c1a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/801e72d2dcd9/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/3193617e51e1/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/7d265ef3c6dd/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/8c3f021e24ef/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/84c6fc78f05a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/c8237c9ad2da/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/9bc1ddc7e861/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9218,78 +9290,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/d72dfa1e4c1a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/801e72d2dcd9/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/3193617e51e1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/7d265ef3c6dd/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/8c3f021e24ef/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/84c6fc78f05a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/c8237c9ad2da/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/aab6801d306a/9bc1ddc7e861/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/839e6dda1525/089ef872f8c5/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -9309,33 +9309,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/aab6801d306a/6beb9f2b496e/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/e1b1e8d87d8a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/30f3fa316ff3/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/8bfba4b23e49/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9371,7 +9344,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/82391c5ee775/</loc>
+    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/e1b1e8d87d8a/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9380,7 +9353,25 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/67aa020067aa/</loc>
+    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/30f3fa316ff3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/8bfba4b23e49/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/82391c5ee775/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9408,6 +9399,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/839e6dda1525/977610ac8448/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/67aa020067aa/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9471,6 +9471,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/839e6dda1525/01ed7b8ac2bf/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/208b0364d729/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9623,7 +9632,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/839e6dda1525/208b0364d729/</loc>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/4ee88e14458f/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9722,114 +9731,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/4ee88e14458f/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/24dc46524e80/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/b35b36f6ed8c/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/393b2eb9eccd/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/2c402b951746/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/512d166378c3/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/6821b5519056/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/65d39b3cca75/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/d4525fcdbed2/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/363cc3d932df/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/18bd9ce3a746/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/7794d7de3b9d/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/d9389014e247/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -9911,7 +9812,97 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/f357063ad566/</loc>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/24dc46524e80/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/b35b36f6ed8c/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/2c402b951746/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/393b2eb9eccd/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/512d166378c3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/6821b5519056/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/65d39b3cca75/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/d4525fcdbed2/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/363cc3d932df/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/18bd9ce3a746/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/13ac23193ea7/7794d7de3b9d/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9929,6 +9920,15 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/f357063ad566/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/posts/93b791d388e7/70eccc7ada35/</loc>
     
     <lastmod>2026-12-25</lastmod>
@@ -9938,7 +9938,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/8aa54016118b/</loc>
+    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/ca640a4d38f8/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -9947,7 +9947,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/ca640a4d38f8/</loc>
+    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/8aa54016118b/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10011,15 +10011,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/93b791d388e7/609d7297dbc2/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/f9f7457d9191/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10092,6 +10083,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/fffa25db63b3/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/93b791d388e7/f9f7457d9191/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10190,7 +10190,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/2336d9135450/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/7a6e5c783e43/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10199,7 +10199,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/7a6e5c783e43/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/2336d9135450/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10218,87 +10218,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/fd7cf4666ef7/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/512157241f75/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/da3547ac88ff/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/412516be6c04/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/0c981fea8860/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/69e160f4d73b/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/daf2ea40c7bc/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/842a9e7c15a1/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/0b76f7bbad8a/</loc>
-    
-    <lastmod>2026-12-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/6456bce3bb85/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10343,7 +10262,79 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/dd373138b665/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/512157241f75/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/da3547ac88ff/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/412516be6c04/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/69e160f4d73b/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/0c981fea8860/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/daf2ea40c7bc/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/842a9e7c15a1/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/0b76f7bbad8a/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/6456bce3bb85/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10361,7 +10352,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/d0b90b603fa5/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/dd373138b665/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10370,7 +10361,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/47aca6041fe1/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/d0b90b603fa5/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10389,6 +10380,15 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/e05105dd2fd6/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/47aca6041fe1/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10433,7 +10433,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/f917eef2ced8/491fc0d935f4/</loc>
+    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/5579c77eceb6/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10442,7 +10442,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/posts/a8b0d367b994/5579c77eceb6/</loc>
+    <loc>https://ceobe33.github.io/project/posts/f917eef2ced8/491fc0d935f4/</loc>
     
     <lastmod>2026-12-25</lastmod>
     
@@ -10510,20 +10510,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/Red/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Gathering/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/tags/%E8%80%81%E7%A7%98%E4%B9%A6/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -10531,14 +10517,14 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/Salary/</loc>
+    <loc>https://ceobe33.github.io/project/tags/%E9%98%BF%E9%BB%84/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%E9%98%BF%E9%BB%84/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Salary/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -10573,21 +10559,14 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/WhichOneuWannaChoose/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Red/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/Story/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Experience/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Gathering/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -10636,49 +10615,28 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/Management/</loc>
+    <loc>https://ceobe33.github.io/project/tags/WhichOneuWannaChoose/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/English/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Story/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%E5%A4%A7%E7%89%9B/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Experience/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%E5%90%91%E4%B8%8A/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Interview/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Eric/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/%E6%A6%86%E6%9C%A8/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Sharpness/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -10686,6 +10644,27 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/tags/%E5%B9%BD%E5%93%A5/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%E5%B0%8F%E9%B1%BC/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%EF%BF%A5Paied/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%E4%B9%94%E5%B8%83/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -10741,28 +10720,49 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/Sharpness/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Management/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%E5%B0%8F%E9%B1%BC/</loc>
+    <loc>https://ceobe33.github.io/project/tags/English/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%EF%BF%A5Paied/</loc>
+    <loc>https://ceobe33.github.io/project/tags/%E5%A4%A7%E7%89%9B/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%E4%B9%94%E5%B8%83/</loc>
+    <loc>https://ceobe33.github.io/project/tags/%E5%90%91%E4%B8%8A/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Interview/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Eric/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%E6%A6%86%E6%9C%A8/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -10993,6 +10993,20 @@
   </url>
   
   <url>
+    <loc>https://ceobe33.github.io/project/tags/%E5%BD%AD%E5%B0%8F%E4%B9%90/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%E7%A7%8B%E6%B0%B4%E5%85%88%E7%94%9F/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://ceobe33.github.io/project/tags/Retire/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -11015,20 +11029,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/tags/%E5%B9%B2%E8%B4%A7/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/%E5%BD%AD%E5%B0%8F%E4%B9%90/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/%E7%A7%8B%E6%B0%B4%E5%85%88%E7%94%9F/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11070,13 +11070,6 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/Sociaty/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://ceobe33.github.io/project/tags/Crab/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -11085,6 +11078,13 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/tags/Anti-PUA-Skill/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Sociaty/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11273,14 +11273,14 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%E4%B9%90%E4%B9%90/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Nicole/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/Nicole/</loc>
+    <loc>https://ceobe33.github.io/project/tags/%E4%B9%90%E4%B9%90/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11329,14 +11329,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/tags/%E7%89%9B%E7%89%9BPrice/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/%E5%B0%8F%E8%8A%92%E6%9E%9C/</loc>
+    <loc>https://ceobe33.github.io/project/tags/Andy-Jin/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11344,83 +11337,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/tags/PUA/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Account/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Relationship/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Million-Salary/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Example/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Positionn/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Education/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Time-Opportunity/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/%E8%81%8C%E5%9C%BA%E5%86%8D%E5%8D%87%E7%BA%A7/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Win/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/YouCore/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/tags/Andy-Jin/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11503,6 +11419,90 @@
     <priority>0.2</priority>
   </url>
   
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%E7%89%9B%E7%89%9BPrice/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%E5%B0%8F%E8%8A%92%E6%9E%9C/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Account/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Relationship/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Million-Salary/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Example/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Positionn/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Education/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Time-Opportunity/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/%E8%81%8C%E5%9C%BA%E5%86%8D%E5%8D%87%E7%BA%A7/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/Win/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/tags/YouCore/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
 
   
   <url>
@@ -11514,13 +11514,6 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/categories/00-%E5%BF%85%E7%9F%A5%E5%BF%85%E4%BC%9A/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/categories/02-%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92%EF%BC%9F/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11541,7 +11534,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/categories/03-%E5%A6%82%E4%BD%95%E9%80%89%E5%9F%8E%E5%B8%82%EF%BC%9F/</loc>
+    <loc>https://ceobe33.github.io/project/categories/02-%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92%EF%BC%9F/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11555,21 +11548,7 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/categories/06-%E5%A6%82%E4%BD%95%E9%80%89%E8%81%8C%E5%8A%A1%EF%BC%9F/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/categories/27-%E8%81%8C%E5%9C%BA%E7%94%9F%E6%B4%BB%E6%8A%80%E8%89%BA/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ceobe33.github.io/project/categories/05-%E5%A6%82%E4%BD%95%E9%80%89%E4%BC%81%E4%B8%9A%EF%BC%9F/</loc>
+    <loc>https://ceobe33.github.io/project/categories/03-%E5%A6%82%E4%BD%95%E9%80%89%E5%9F%8E%E5%B8%82%EF%BC%9F/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11591,6 +11570,27 @@
   
   <url>
     <loc>https://ceobe33.github.io/project/categories/30-%E8%81%8C%E5%9C%BA%E4%BA%92%E5%8A%A8/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/categories/05-%E5%A6%82%E4%BD%95%E9%80%89%E4%BC%81%E4%B8%9A%EF%BC%9F/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/categories/06-%E5%A6%82%E4%BD%95%E9%80%89%E8%81%8C%E5%8A%A1%EF%BC%9F/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ceobe33.github.io/project/categories/27-%E8%81%8C%E5%9C%BA%E7%94%9F%E6%B4%BB%E6%8A%80%E8%89%BA/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -11688,14 +11688,14 @@
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/categories/23-%E9%87%87%E8%B4%AD%E8%81%8C%E4%BD%8D%E5%85%A5%E9%97%A8/</loc>
+    <loc>https://ceobe33.github.io/project/categories/21-%E5%90%8C%E4%BA%8B%E5%A6%82%E4%BD%95%E7%9B%B8%E5%A4%84%EF%BC%9F/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://ceobe33.github.io/project/categories/21-%E5%90%8C%E4%BA%8B%E5%A6%82%E4%BD%95%E7%9B%B8%E5%A4%84%EF%BC%9F/</loc>
+    <loc>https://ceobe33.github.io/project/categories/23-%E9%87%87%E8%B4%AD%E8%81%8C%E4%BD%8D%E5%85%A5%E9%97%A8/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
